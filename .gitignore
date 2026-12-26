@@ -3,5 +3,9 @@ __pycache__/
 .pytest_cache/
 .cache/
 reports/
+desktop.ini
+Thumbs.db
 
 docs/
+my_reports/
+my_submissions/
