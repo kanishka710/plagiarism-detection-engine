@@ -105,6 +105,24 @@ Notes on non-1.00 passage precision:
 | **S4** Shared prompt (`01`, `02`, `03`) | **PASS** | `0.0%` overlap among the trio; all 6 prompt sentences listed under `discounted_passages` |
 | **S5** Batch summary | **PASS** | All 15/15 files present in `reports/summary.md` and pairwise matrix |
 
+### 4.4 Ad-hoc Large-PDF Stress Test (not committed)
+
+To stress-test real-world formatting and scale outside the committed synthetic dataset, the calibrated pipeline was also run locally on two independently formatted course-notes PDFs added temporarily to `sample_submissions/` and **removed prior to submission** (so these numbers are not reproduced by the default repo command):
+
+- `Web_Mining_Easy_Notes.pdf`: **33 pages, 11,800 words** (0 images)
+- `WebIntelligence_Notes_English.pdf`: **63 pages, 16,797 words** (0 images)
+
+Observed results (17-file batch + 14 reference articles, CPU offline mode):
+
+| File | Risk | Peer % | External % | AI % | Matched source |
+| --- | --- | ---: | ---: | ---: | --- |
+| `Web_Mining_Easy_Notes.pdf` | `HIGH` | `46.9%` | `0.0%` | `4.4%` (`medium`) | `WebIntelligence_Notes_English.pdf` only |
+| `WebIntelligence_Notes_English.pdf` | `HIGH` | `41.2%` | `0.0%` | `5.3%` (`medium`) | `Web_Mining_Easy_Notes.pdf` only |
+
+- **Zero cross-talk:** All 100 other non-matching pairs stayed `0.0%` (`TN=100, FN=0`). All 4 committed manifest pairs, micro passage P/R (`0.86 / 0.88`), and **S1–S5 (5/5 PASS)** remained unchanged. (`evaluate.py` logged `FP=1` only because this ad-hoc pair is not in `dataset_manifest.json`.)
+- **Real paraphrase examples caught:** Reworded versions of the same PageRank worked example (cosine `0.931`, 5-gram `0.45`), Goal Types table (`0.844`, 5-gram `0.03`), Web Mining timeline (`0.866`, 5-gram `0.05`), `requests`/`BeautifulSoup` snippet (`0.812`, 5-gram `0.24`), Segmentation example (`0.773`, 5-gram `0.08`), Random Surfer explanation (`0.768`, 5-gram `0.02`), and A/B test hypothesis (`0.750`, 5-gram `0.06`).
+- **Observed CPU latency:** Total runtime rose to **`5m 12s`** on CPU, dominated by sequential RoBERTa AI-detector inference across the two large PDFs — empirical confirmation of why production deployments need batched GPU workers for AI classification (alongside ASR).
+
 ## 5. AI-Detection Evaluation (`evaluation/benchmark_ai.py`)
 
 Benchmarked on `evaluation/ai_samples/` (`n = 8`: 4 AI-generated texts + 4 human/public-domain excerpts) plus user-supplied `sample_submissions/09.pdf` (`n = 9` total; threshold `50%`). All sample authorship labels are recorded in `evaluation/ai_samples/sources.json`.
