@@ -58,12 +58,11 @@
     },
     {
       "file": "09.pdf",
-      "role": "formal_human_placeholder",
-      "authorship": "ai",
+      "role": "formal_human",
+      "authorship": "human",
       "expected_status": "OK",
-      "has_shared_prompt": true,
-      "pending_human_replacement": true,
-      "note": "AI-written stand-in for Phase 0; replace with genuine human-written text before Phase 3/5 evaluation."
+      "has_shared_prompt": false,
+      "note": "User-supplied human-written formal text (1-page excerpt, page number 5 in footer)."
     },
     {
       "file": "10.docx",
@@ -75,22 +74,16 @@
     {
       "file": "11.mp4",
       "role": "cross_modal",
-      "authorship": "ai",
+      "authorship": "human",
       "expected_status": "OK",
-      "tts_standin": true,
-      "tts_engine": "windows_sapi",
-      "pending_human_replacement": true,
-      "note": "TTS stand-in reading paragraph 4 of 02.pdf; replace with human voice recording before final submission."
+      "note": "User voice recording reading paragraph 3 of 02.pdf."
     },
     {
       "file": "12.mp4",
       "role": "original",
-      "authorship": "ai",
+      "authorship": "human",
       "expected_status": "OK",
-      "tts_standin": true,
-      "tts_engine": "windows_sapi",
-      "pending_human_replacement": true,
-      "note": "Fast TTS stand-in (rate=2) with light pink noise; replace with human voice recording before final submission."
+      "note": "User voice recording of original spoken content (tests real-world ASR errors)."
     },
     {
       "file": "13.mp4",
@@ -141,7 +134,7 @@
       "b": "11.mp4",
       "type": "cross_modal",
       "planted_text": [
-        "Standardizing machine templates internally while shifting prior-authorization verification seventy-two hours ahead of arrival eliminates nearly sixty percent of avoidable same-day cancellations. Embedding payer-rule checklists directly inside the referral intake portal prevents incomplete documentation from reaching the scanning bay, lowering rework claims dramatically. Pilot testing across three busy centers raised scanner utilization by fourteen percentage points and trimmed paid technologist overtime by nearly one-third inside two quarters."
+        "We evaluated two strategic remediation options: deploying automated slot-level template balancing with integrated prior-authorization checks versus outsourcing all revenue-cycle intake to a national billing vendor. Third-party intake firms promise rapid standardization across payer rules, yet flat percentage fees divert durable operating cash out of the network and reduce direct feedback between front-desk schedulers and referring nurse coordinators. Worse, rigid off-site scripts historically triggered higher drop-off among older patients needing clear fasting instructions."
       ]
     }
   ],

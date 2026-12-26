@@ -10,13 +10,13 @@ from .pdf import extract_pdf
 from .video import extract_video
 
 log = logging.getLogger(__name__)
-IGNORED = {"dataset_manifest.json", "sources.json"}
+IGNORED = {"dataset_manifest.json", "sources.json", "desktop.ini", "thumbs.db"}
 
 
 def list_files(folder: str) -> List[Path]:
     root = Path(folder)
     return sorted(p for p in root.rglob("*")
-                  if p.is_file() and p.name not in IGNORED
+                  if p.is_file() and p.name.lower() not in IGNORED
                   and not any(part.startswith((".", "~$")) for part in p.relative_to(root).parts))
 
 

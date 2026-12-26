@@ -7,7 +7,6 @@ import pymupdf
 from ..models import Block, Document, Location
 
 MARGIN = 0.12
-PAGE_NUM_MARGIN = 0.10
 MAX_RUNNING_CHARS = 120
 
 
@@ -29,19 +28,18 @@ def extract_pdf(path: str, doc: Document) -> Document:
                     # Require the whole block to sit inside the margin band so body
                     # paragraphs touching narrow margins are not mistaken for headers.
                     b[3] < height * MARGIN or b[1] > height * (1 - MARGIN),
-                    b[3] < height * PAGE_NUM_MARGIN or b[1] > height * (1 - PAGE_NUM_MARGIN),
                 )
                 for b in blocks
             ])
     repeated = Counter(
-        k for p in pages for k in {_key(t) for t, in_band, _ in p if in_band}
+        k for p in pages for k in {_key(t) for t, in_band in p if in_band}
     )
     n_pages = len(pages)
     for number, blocks in enumerate(pages, start=1):
-        for text, in_band, in_page_num_band in blocks:
+        for text, in_band in blocks:
             key = _key(text)
             page_number = (
-                in_page_num_band
+                in_band
                 and re.fullmatch(r"\s*(page\s*)?\d+(\s*(of|/)\s*\d+)?\s*", text, re.I)
             )
             short_margin_block = in_band and len(key) <= MAX_RUNNING_CHARS
