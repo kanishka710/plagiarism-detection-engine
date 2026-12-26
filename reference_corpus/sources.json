@@ -58,5 +58,29 @@
     "url": "",
     "license": "synthetic-cc0",
     "synthetic": true
+  },
+  "ref_11.txt": {
+    "title": "Lean manufacturing",
+    "url": "https://en.wikipedia.org/wiki/Lean_manufacturing",
+    "license": "CC-BY-SA-4.0",
+    "synthetic": false
+  },
+  "ref_12.txt": {
+    "title": "Bullwhip effect",
+    "url": "https://en.wikipedia.org/wiki/Bullwhip_effect",
+    "license": "CC-BY-SA-4.0",
+    "synthetic": false
+  },
+  "ref_13.txt": {
+    "title": "Economies of scale",
+    "url": "https://en.wikipedia.org/wiki/Economies_of_scale",
+    "license": "CC-BY-SA-4.0",
+    "synthetic": false
+  },
+  "ref_14.txt": {
+    "title": "Light-emitting diode",
+    "url": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+    "license": "CC-BY-SA-4.0",
+    "synthetic": false
   }
 }

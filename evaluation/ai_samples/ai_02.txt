@@ -1,0 +1,10 @@
+Tailscale is a zero-config mesh VPN service built on top of the WireGuard open-source protocol. It allows you to create a secure, encrypted overlay network (called a tailnet) across your devices—servers, laptops, mobile devices, containers, and cloud instances—regardless of where they sit behind firewalls or NATs.
+Architecture & How It Works:
+
+Peer-to-Peer Mesh Topology: Unlike traditional hub-and-spoke VPNs that force traffic through a central gateway bottleneck, Tailscale establishes direct peer-to-peer connections between devices whenever possible.
+
+Separation of Control and Data Planes: Tailscale manages public keys, access control policies, and NAT traversal coordination via a central control server. However, actual encrypted network traffic (data plane) flows directly between your nodes using end-to-end WireGuard encryption. Tailscale servers cannot decrypt or view your data.
+
+NAT Traversal (STUN/DERP): Uses hole-punching techniques so devices behind restrictive home routers or cloud VPC subnets can talk directly. If direct connection fails, encrypted traffic routes through fallback relays (DERP nodes).
+
+Identity-Based Authentication: Integrates with single sign-on (SSO) providers (Google, GitHub, Microsoft, Okta) to automatically assign identity and IP addresses (100.x.y.z carrier-grade NAT space) to nodes.

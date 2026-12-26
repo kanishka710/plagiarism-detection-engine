@@ -1,0 +1,145 @@
+A light-emitting diode (LED) is an electronic component that uses a semiconductor to emit light when current flows through it. LEDs are transducers of electricity into light. Electrons in the semiconductor recombine with electron holes, thereby releasing energy in the form of photons. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor.
+
+White light can be obtained by using multiple, single color LEDs or a single color LED combined with or without a layer of light-converting phosphor.
+
+In 1962, the earliest practical LEDs emitted low-intensity infrared (IR) light used in remote-control circuits, such as those used with a wide variety of consumer electronics. The first visible-light LEDs were of low intensity and limited to red, gradually transitioning to other colors. In the 1970s, LEDs were low light output; often used as monochromatic indicator lamps, replaced small incandescent bulbs, and used in seven-segment displays.
+
+In the 1980s, technical developments produced LEDs available in visible, ultraviolet (UV), and infrared wavelengths with high, low, or intermediate light output; allowing, when combined in enough quantity, white LEDs to be suitable for room, street, and outdoor lighting. LEDs have also given rise to new types of display backlights and sensors, while their high switching rates have uses in advanced communications technology. LEDs have been used in diverse applications such as aviation lighting, fairy lights, strip lights, automotive headlamps, billboards, stage lighting, general lighting, traffic signals, camera flashes, lighted wallpaper, horticultural grow lights, and medical devices.
+
+lower power consumption,
+
+reduced waste heat,
+
+longer lifetime,
+
+improved physical robustness
+
+smaller sizes
+
+faster switching.
+
+electrical limitations to low voltage and generally to DC (not AC) power,
+
+inability to provide steady illumination from a pulsing DC or an AC electrical supply source,
+
+lower maximum operating (< 300 °C) and storage temperatures. In 2026, phosphor-free nano-wire LEDs operate in temperatures up to 1,000 °C with degradation of only 17% of the original intensity.
+
+susceptibility to electrostatic discharge
+
+In 1906, electroluminescence from a solid-state diode was discovered, later published in February 1907 in Electrical World, by Henry Joseph Round of Marconi Labs by observing various carborundum (silicon carbide) crystals that would emit yellow, light green, orange, or blue light when a voltage was passed between the poles. In 1927, an indirect bandgap, green silicon carbide LED was created by Soviet inventor Oleg Losev.
+
+In 1962, commercially viable LEDs became available after Texas Instruments engineers patented efficient near-infrared emission from a diode based on gallium arsenides (GaAs). In the 1970s, LEDs costing less than 5 cents were developed by Monsanto and Hewlett-Packard for widespread use.
+
+In the early 1990s, Shuji Nakamura, Hiroshi Amano and Isamu Akasaki developed bright and efficient blue light-emitting diodes, that along with phosphors brought white lighting and full-color LED backlit displays into practical use; leading to the 2014 Nobel Prize in Physics.
+
+In a light-emitting diode, the recombination of electrons and electron holes in a semiconductor produces light (infrared, visible or UV), a process called electroluminescence. The wavelength of the light depends on the energy band gap of the semiconductors used. Since these materials have a high index of refraction, design features of the devices, such as special optical coatings and die shape, are required to efficiently emit light.
+
+Unlike a laser, light emitted from an LED is not spectrally or spatially coherent, highly monochromatic (<2 nm bandwidth), of very high intensity (>10 W peak).[1] LEDs’ spectrum are sufficiently narrow (50 - 100 nm) that it appears monochromatic to the human eye as a pure (saturated) color.
+
+By selection of different semiconductor materials, single-color LEDs can be made that emit light in a narrow band (50-100 nm) of wavelengths, from the near-infrared through the visible spectrum and into the ultraviolet (UV) range. LED operating voltage increases as the emitted wavelengths shorten (red to violet), due to the increasing band gap of the semiconductor needed to create such wavelengths.
+
+Blue LEDs have an active region primarily consisting of one or more InGaN quantum wells sandwiched between thicker layers of GaN, called cladding layers. By varying the relative In/Ga fraction in the InGaN quantum wells, light emission can in theory be varied from violet to amber.
+
+Green LEDs manufactured from the InGaN/GaN system are far more efficient and brighter than green LEDs produced with non-nitride material systems, but direct-emitting practical devices still exhibit efficiency (<35% EQE) too low for high-brightness applications.
+
+Aluminium gallium nitride (AlGaN) of varying Al/Ga fraction can be used to manufacture the cladding and quantum well layers for ultraviolet LEDs, but the efficiency (10% - 15% EQE) has not yet reached the level of efficiency and technological maturity of InGaN/GaN blue/green LEDs.
+
+AlGaN cladding and unalloyed GaN is used to form the active quantum well layers of an LED emitting near-ultraviolet light with a peak wavelength centered around 365 nm. Near/Long-UV emitters at wavelengths around 360–395 nm are inexpensive and common; used in black light lamp replacements for inspection of anti-counterfeiting UV watermarks in documents and bank notes, and UV curing.
+
+2007 research shows that commercially available UVA LEDs (365 nm) are effective for disinfection and sterilization.
+
+In 2026, substantially more expensive, shorter-wavelength UV diodes are commercially available for wavelengths down to 240 nm; many of which are fabricated at scale with an AlGaInN quantum well layer.
+
+The photosensitivity of microorganisms approximately matches the absorption spectrum of DNA, with a peak at about 260 nm, allows UV emitting at 250–270 nm to be effective disinfection and sterilization devices for various applications: air ducting, water, surfaces.
+
+UV-C (deep UV < 280 nm) wavelengths were obtained in laboratories using aluminium nitride (210 nm), boron nitride (215 nm) and diamond (235 nm) quantum well layers.
+
+The following table of conventional LEDs shows the available colors with wavelength range, voltage drop and variety of inorganic semiconductor materials:
+
+White light-emitting diodes (WLED) are created by two primary ways:
+
+RGB system or package using individual, monochromatic LEDs (phosphor converting or phosphor-less) that emit three primary colors—red, green and blue.
+
+Single LEDs
+
+Phosphor converting a single monochromatic LED — blue or UV with a phosphor material that converts output into broad-spectrum white light, similar to how a fluorescent lamp produces white light.
+
+Phosphor-free LED using multiple layers of InGaN/GaN cladding and multiple, monochromatic quantum wells, each well with its own emission spectra, being explored since the 2020s and product releases in 2026.
+
+Each way in application needs to consider optimal color stability, color rendering capability, and luminous efficacy.
+
+LED's emission power decays exponentially with rising temperature,
+
+resulting in a substantial change in color stability, that may hinder high-temperature industrial use.
+
+'Whiteness' of LED light produced can be engineered to suit the human eye in various color temperatures. Separately because of metamerism, it is possible to have different emission spectra appear the same on a white surface, while that same light source when reflecting on the same colored object may appear of a different color; creating the issue of color rendition. LED phosphors do not emit wavelengths but rather reflect existing wavelengths, creating a phenomenon where a colored (orange, cyan, etc.) object could appear with a much darker or with shifted color. To achieve the best color rendition LEDs may use a phosphor mix, resulting in less efficiency.
+
+In fall 1996, the first white light-emitting diodes (LEDs) were offered for sale. Nichia made some of the first white LEDs which were based on blue LEDs with Ce:YAG phosphor (often grown using the Czochralski method).
+
+Most perceivable colors can be formed by mixing separate red, green, and blue sources to produce white light with an electronic control circuit, that could fail. RGB systems use multiple LEDs, each with their own emission pattern, separated spatially that may cause color balance to change depending on the angle of view; even if the RGB sources are in a single package. Modern RGB systems and RGB LEDs improve the angle of view variance by using smaller LED's, ensuring uniform bonding, using diffusion resins, binning LED's for color uniformity, or using lens diffusers. Nonetheless, this method has many applications because of the unlimited flexibility of using the electronic control circuit to mix different colors, and this mechanism also produces white light with high quantum efficiency.
+
+Monochromatic LEDs can combine to create white light by several methods:
+
+dichromatic (RG)
+
+trichormatic (RGB)
+
+tetrachromatic (RGBW).
+
+The color method chosen may result in higher luminous efficacy with lower color rendering, presenting a trade-off between luminous efficacy and color rendering. For example, dichromatic white LEDs have the best luminous efficacy (>350 lm/W), but the lowest color rendering (67 CRI). Although tetrachromatic white LEDs have excellent color rendering (95+ CRI), they often have poor luminous efficacy (306 lm/W). Trichromatic white LEDs are in between, having both good luminous efficacy (336 lm/W) and fair color rendering (89 CRI).
+
+Dimming a white LED source to match the color characteristics of incandescent lamps is difficult because manufacturing variations, age, and temperature may change the actual color value output. To emulate the appearance of incandescent lamp dimming, LEDs may require a feedback system with a color sensor to actively monitor and control the color.
+
+Mixed white LEDs with dim-to-warm capabilities are offered using ordinary 2700K white LED bulbs that contain a small red LED that turns on when the bulb is dimmed; making the color warmer, emulating a dimmable incandescent light bulb.
+
+There are RGBW LEDs that combine RGB units with a phosphor white LED on the market. Doing so retains the extremely tunable color of RGB LEDs, but allows color rendering and efficiency to be swiftly optimized by using the calibrated white LED for primary illumination when a color close to white is selected.
+
+"tunable white" LEDs are available that blend two extremes of color temperatures (commonly 2700K and 6500K) to produce intermediate values; allowing users to change the lighting to suit the current use of a multifunction room. Simple, linear two-white blends, a straight line on the chromaticity diagram, will have a pink bias, becoming most severe in the middle. A small amount of green light, provided by another LED, could correct the problem. Some products are RGBWW, i.e. RGBW with tunable white.
+
+The color emission spectrum or color temperature of white phosphor-converted LEDs can be controlled by changing the concentration of several phosphors that form a phosphor blend used in an LED package. This method involves coating LEDs of one color (mostly blue LEDs made of InGaN) with phosphors that emit different colors when excited to form white light; the resultant LEDs are called phosphor-based or phosphor-converted white LEDs (pcLEDs).
+
+A fraction of the blue light undergoes the Stokes shift, which transforms it from shorter wavelengths to longer. Depending on the original LED's color, various color phosphors are used. Using several phosphor layers of distinct colors broadens the emitted spectrum, effectively raising the color rendering index (CRI).
+
+Phosphor-based LEDs have efficiency losses due to heat loss from the Stokes shift and other phosphor-related issues. Their luminous efficacies compared to normal LEDs depend on the spectral distribution of the resultant light output and the original wavelength of the LED itself. For example, the luminous efficacy of a typical YAG yellow phosphor-based white LED ranges from 3 to 5 times the luminous efficacy of the original blue LED because of the human eye's greater sensitivity to yellow than to blue (as modeled in the luminosity function).
+
+Due to the simplicity of manufacturing, the phosphor method is still the most popular method for making high-intensity white LEDs. The design and production of a light source or light fixture using a monochrome emitter with phosphor conversion is simpler and cheaper than a complex RGB system requiring control circuits, and the majority of high-intensity white LEDs presently on the market are manufactured using phosphor light conversion.
+
+Some phosphor-based white LEDs encapsulate InGaN blue LEDs inside phosphor-coated epoxy. Alternatively, the InGaN blue LEDs LED might be paired with a remote phosphor, a preformed polycarbonate piece coated with the phosphor material. Remote phosphors provide more diffuse light, desirable for many applications and are more tolerant of variations in the LED emission spectrum.
+
+Gallium-nitride-on-silicon (GaN-on-Si) substrates are being used to produce white LEDs using 200-mm silicon wafers, instead of the typical, relatively small (100- or 150-mm wafer) and costly, sapphire substrate. To avoid loss of light, substrates must be coupled with a mirror-like collector to reflect the light. In 2025 <5% of all GaN LEDs are made with GaN-on-Si, falling well short of 2013 predictions.
+
+Among the challenges being faced to improve the efficiency of LED-based white light sources is the development of more efficient phosphors. As of 2010, the most efficient yellow phosphor remains the YAG phosphor, with less than 10% Stokes shift loss. Losses attributable to internal optical losses due to re-absorption in the LED chip and packaging itself can account for another 10% to 30% loss.
+
+In the 2020s, in the area of phosphor LED development, much effort is being spent on optimizing LEDs characteristics: higher efficiency, light output and operating temperatures. For instance, efficiency can be raised by adapting better package design or by using a more suitable type of phosphor. Process controls during the phosphor sintering process or process is frequently used to address the issue of varying phosphor thickness. A post-process conformal coating may also be implemented to improve LED characteristics
+
+The yellow converting phosphor is made of rare earth containing, cerium-doped yttrium aluminium garnet (YAG) crystals suspended in the package or coated on the LED. The naturally yellow-colored YAG phosphor causes white LEDs to appear yellow when off. Intentionally designed spaces between the YAG crystals allow some blue light to pass through without color conversion to emulate sunlight spectrum.
+
+Phosphors like rare earth free manganese(IV)-doped potassium fluorosilicate (PFS) add red light which may improve CRI and can be mixed with a conventional Ce:YAG phosphor.
+
+In LEDs with PFS and Ce:YAG phosphors, some blue light passes through the phosphors; the Ce:YAG phosphor converts blue light to green and yellow (with some red) light, and the PFS phosphor converts blue light to red light.
+
+White LEDs can also be made by coating near-ultraviolet (NUV) LEDs with a mixture of rare earth europium-based phosphors emitting red and blue, plus copper- and aluminium-doped zinc sulfide (ZnS:Cu, Al) emitting green. This method is less efficient than blue LEDs with YAG:Ce phosphor, as the Stokes shift is larger, but can yield light with CRI > 90. Even with higher phosphor losses, due to the higher radiative output of ultraviolet LEDs over blue ones, both methods can offer comparable brightness. A concern is that UV light may leak from a malfunctioning light source and cause harm to human eyes or skin.
+
+LEDs without phosphors, while offering a lower CRI (<90) than for general lighting (>90), eliminate the light intensity losses typical in a phosphor layer; enabling the highest brightness needed for displays; whether used for backlighting or direct illumination of the pixels.
+
+Homoepitaxially grown Zinc selenide (ZnSe), on ZnSe substrate, white LEDs have been developed lacking yellow phosphors found in conventional white LEDs. In ZnSe LEDs, the active region emits blue light, while the conductive ZnSe substrate emits yellow light, resulting in white light output. Researchers suggest these LEDs offer lower operating voltages and a wider range of color temperatures than conventional white LEDs.
+
+In 2017, phosphor-free, InGaN and GaN semiconductors with multiple quantum wells were fabricated with an 82 CRI.; by 2020, devices with 88 CRI were fabricated.
+
+In an organic light-emitting diode (OLED), the electroluminescent material composing the emissive layer of the diode is an organic compound. The organic material is electrically conductive due to the delocalization of pi electrons caused by conjugation over all or part of the molecule, and the material therefore functions as an organic semiconductor. The organic materials can be small organic molecules in a crystalline phase, or polymers.
+
+OLEDs when compared to LEDs can have the following advantages:
+
+thin, low-cost displays
+
+low driving voltage
+
+wide viewing angle
+
+high contrast
+
+high color gamut.
+
+printable and flexible displays.
+
+OLEDs are commonly used to make visual displays for portable electronic devices such as cellphones, digital cameras, lighting and televisions.

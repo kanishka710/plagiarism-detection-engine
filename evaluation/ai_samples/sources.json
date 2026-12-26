@@ -1,0 +1,74 @@
+{
+  "ai_01.txt": {
+    "title": "Synthetic AI sample 1",
+    "author": "LLM (coding assistant)",
+    "year": 2026,
+    "source_url": "",
+    "authorship": "ai",
+    "license": "synthetic-cc0",
+    "words": 204
+  },
+  "ai_02.txt": {
+    "title": "AI sample 2 (Tailscale explainer)",
+    "author": "LLM (user-supplied)",
+    "year": 2026,
+    "source_url": "",
+    "authorship": "ai",
+    "license": "synthetic-cc0",
+    "words": 177
+  },
+  "ai_03.txt": {
+    "title": "AI sample 3 (Prefix trie explainer)",
+    "author": "LLM (user-supplied)",
+    "year": 2026,
+    "source_url": "",
+    "authorship": "ai",
+    "license": "synthetic-cc0",
+    "words": 304
+  },
+  "ai_04.txt": {
+    "title": "Synthetic AI sample 4",
+    "author": "LLM (coding assistant)",
+    "year": 2026,
+    "source_url": "",
+    "authorship": "ai",
+    "license": "synthetic-cc0",
+    "words": 188
+  },
+  "human_02.txt": {
+    "title": "Eisenhower's farewell address (audio transcript)",
+    "author": "Dwight D. Eisenhower",
+    "year": 1961,
+    "source_url": "https://en.wikisource.org/wiki/Eisenhower%27s_farewell_address_%28audio_transcript%29",
+    "authorship": "public_domain",
+    "license": "public_domain",
+    "words": 271
+  },
+  "human_03.txt": {
+    "title": "User-supplied human notes",
+    "author": "User (candidate)",
+    "year": 2026,
+    "source_url": "",
+    "authorship": "human",
+    "license": "user-supplied",
+    "words": 186
+  },
+  "human_04.txt": {
+    "title": "Franklin D. Roosevelt's First Inaugural Address",
+    "author": "Franklin D. Roosevelt",
+    "year": 1933,
+    "source_url": "https://en.wikisource.org/wiki/Franklin_D._Roosevelt%27s_First_Inaugural_Address",
+    "authorship": "public_domain",
+    "license": "public_domain",
+    "words": 248
+  },
+  "human_05.txt": {
+    "title": "Supply chain management",
+    "author": "Wikipedia contributors",
+    "year": null,
+    "source_url": "https://en.wikipedia.org/wiki/Supply_chain_management",
+    "authorship": "human",
+    "license": "CC-BY-SA-4.0",
+    "words": 251
+  }
+}

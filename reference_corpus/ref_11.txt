@@ -1,0 +1,15 @@
+At its core, Lean eliminates activities that do not add value for the customer. Where just-in-time (JIT) manufacturing focuses on inventory strategy — receiving goods only as needed to reduce costs and waste — Lean goes further by reducing cycle time, flow time, and throughput time across the entire system, including marketing and customer service. According to one study: "While Just-In-Time manufacturing focuses on efficiency of inventory strategy to eliminate waste and enhance productivity, Lean manufacturing uses efficiency in its system setups to reduce cycle, flow, and throughput times being the added values to customers."
+
+By receiving goods only when needed, Lean reduces inventory costs and wastage, while increasing productivity and profit. A successful operation depends on producers having fast and high-quality processes that can generate on-demand, result of involving workers bottom-up.
+
+Frederick Winslow Taylor documented manufacturing efficiencies in Principles of Scientific Management (1911), and Henry Ford applied these ideas in the early 1900s. However, these methods addressed physical organization only, not management systems or culture.
+
+Before World War II, American statistician W. Edwards Deming and Walter A. Shewhart developed the earliest formalized modern manufacturing philosophies, applying statistical models to improve efficiency in large U.S. military manufacturers during the war. American industry largely rejected their methods at the time.
+
+Continuous production improvement and incentives for such were documented in Taylor's Principles of Scientific Management (1911):
+
+"... whenever a workman proposes an improvement, it should be the policy of the management to make a careful analysis of the new method, and if necessary conduct a series of experiments to determine accurately the relative merit of the new suggestion and of the old standard. And whenever the new method is found to be markedly superior to the old, it should be adopted as the standard for the whole establishment."
+
+"...after a workman has had the price per piece of the work he is doing lowered two or three times as a result of his having worked harder and increased his output, he is likely entirely to lose sight of his employer's side of the case and become imbued with a grim determination to have no more cuts if soldiering [marking time, just doing what he is told] can prevent it."
+
+Shigeo Shingo cites reading Principles of Scientific Management in 1931 and being "greatly impressed to make the study and practice of scientific management his life's work".

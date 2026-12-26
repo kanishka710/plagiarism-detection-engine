@@ -1,0 +1,17 @@
+Profile info is self loaded - prefilled data.
+
+AI Interview functionality - fine, six questions asking on Role & Tools, Key Experience, Core Competencies (Self-Assessed), Development Focus. Updated and added skills
+
+Dropdown menu UI not uniform in several places
+
+Projects can only be created via a dedicated Requests Section; directory and AI match allows creating requests but not project creation(only selection) in their pop up windows.
+
+Directory section - not reliable search filtering, Not same results output in same research, filters sometimes fail.
+
+Access permission for request filling window available to everyone. Normal Employees cannot access the request creation option in the dedicated Requests Section but are shown the create request option after selecting a suitable match. Although it does not allow final submission to normal employees. ( frontend pop window and option for request creation should not be available anywhere to normal employees)
+
+Window blackout after request creation (had to reload, although request was successfully created)
+
+Approvals reject or accept option was available to both requester and employee. Should not be shown for requester(?)
+
+External vs Internal vendors comparison shows no external vendors data yet.

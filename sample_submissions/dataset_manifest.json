@@ -96,6 +96,16 @@
       "role": "empty",
       "authorship": "none",
       "expected_status": "UNREADABLE"
+    },
+    {
+      "file": "15.docx",
+      "role": "external",
+      "authorship": "human",
+      "expected_status": "OK",
+      "has_shared_prompt": false,
+      "source_url": "https://en.wikipedia.org/wiki/Light-emitting_diode",
+      "license": "CC-BY-SA-4.0",
+      "note": "Wikipedia excerpt (Light-emitting diode) matched against reference_corpus/ref_14.txt."
     }
   ],
   "pairs": [
@@ -105,7 +115,7 @@
       "type": "exact",
       "planted_text": [
         "Across the twelve coastal zones, average van fill rates fell to forty-one percent during mid-afternoon runs because dispatchers prioritized promised arrival times over route consolidation. Drivers spent nearly thirty-four percent of paid shift hours idling in bridge bottlenecks and waiting at curb zones outside apartment complexes with restricted loading bays. Fuel surcharge variance compounded the issue whenever urgent repeat trips covered identical residential blocks twice in the same afternoon.",
-        "By contrast, clustering online orders into three synchronized dispatch waves per day paired with neighborhood pickup lockers raises mean vehicle utilization from forty-one percent to seventy-four percent within six months. Afternoon pickup incentives—specifically waiving the standard packing fee for customers collecting between five and seven in the evening—shift nearly twenty-eight percent of single-bag orders away from expensive residential drops. Automated crate labels reduce staging mispicks, cutting costly re-delivery dispatches almost in half during pilot trials at four inland stores."
+        "By contrast, clustering online orders into three synchronized dispatch waves per day paired with neighborhood pickup lockers raises mean vehicle utilization from forty-one percent to seventy-four percent within six months. Afternoon pickup incentives\u2014specifically waiving the standard packing fee for customers collecting between five and seven in the evening\u2014shift nearly twenty-eight percent of single-bag orders away from expensive residential drops. Automated crate labels reduce staging mispicks, cutting costly re-delivery dispatches almost in half during pilot trials at four inland stores."
       ]
     },
     {
@@ -117,7 +127,7 @@
         "Pure rooftop solar alone delivers meaningful midday kilowatt-hour savings, yet generation drops rapidly after five in the afternoon precisely when plastic presses continue operating through second-shift transitions.",
         "Two financing paths were compared: outright balance-sheet purchase versus a fifteen-year energy-as-a-service lease with a specialized infrastructure developer.",
         "Rather than retrofitting every site simultaneously, Sunridge should deploy batteries first at the two highest-tariff facilities operating continuous three-shift molding schedules.",
-        "Months one through six prioritize interval-meter audits, structural roof engineering, and utility interconnection applications—typically the longest critical-path bottleneck in southwestern service territories.",
+        "Months one through six prioritize interval-meter audits, structural roof engineering, and utility interconnection applications\u2014typically the longest critical-path bottleneck in southwestern service territories.",
         "Months seven through twelve cover mechanical installation, inverter commissioning, and shadow-mode dispatch testing across one full shoulder season before relying on automated peak curtailment during peak summer months."
       ]
     },
@@ -145,6 +155,16 @@
       "planted_text": [
         "When fare multipliers climb steeply during shoulder periods, price-sensitive riders migrate back to private cars or intercity buses rather than shifting their departure times by two hours. Over repeated billing cycles, erratic ticket prices undermine the predictability that drives monthly pass adoption and corporate travel contracts. Public transit authorities therefore often achieve healthier revenue stability by capping dynamic surcharges at a transparent ceiling while pairing moderate peak pricing with guaranteed off-peak bundle discounts.",
         "Empirical fare audits across European and East Asian commuter lines also reveal that simplified three-band tariff structures outperform continuous real-time repricing on customer satisfaction metrics. Travelers tolerate predictable peak, standard, and saver bands because they can plan household budgets around clear departure windows without checking fluctuating apps before every commute."
+      ]
+    },
+    {
+      "file": "15.docx",
+      "reference": "ref_14.txt",
+      "planted_text": [
+        "A light-emitting diode (LED) is an electronic component that uses a semiconductor to emit light when current flows through it. LEDs are transducers of electricity into light. Electrons in the semiconductor recombine with electron holes, thereby releasing energy in the form of photons. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor.",
+        "In 1906, electroluminescence from a solid-state diode was discovered, later published in February 1907 in Electrical World, by Henry Joseph Round of Marconi Labs by observing various carborundum (silicon carbide) crystals that would emit yellow, light green, orange, or blue light when a voltage was passed between the poles. In 1927, an indirect bandgap, green silicon carbide LED was created by Soviet inventor Oleg Losev.",
+        "In 1962, commercially viable LEDs became available after Texas Instruments engineers patented efficient near-infrared emission from a diode based on gallium arsenides (GaAs). In the 1970s, LEDs costing less than 5 cents were developed by Monsanto and Hewlett-Packard for widespread use.",
+        "In the early 1990s, Shuji Nakamura, Hiroshi Amano and Isamu Akasaki developed bright and efficient blue light-emitting diodes, that along with phosphors brought white lighting and full-color LED backlit displays into practical use; leading to the 2014 Nobel Prize in Physics."
       ]
     }
   ]

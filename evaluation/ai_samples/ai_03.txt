@@ -1,0 +1,13 @@
+A prefix trie (often just called a "trie," pronounced "try") is a specialized, tree-like data structure designed to efficiently store and retrieve strings. Instead of storing an entire word in a single node, a trie breaks words down into individual characters and stores them along the descending paths of the tree.
+
+Here is how the mechanics break down:
+The Root: The topmost node is empty. It serves as the starting point for all stored strings.
+Shared Paths: Each step down from the root represents the next character in a word. If you insert "and" and "ant," they share the exact same nodes for 'a' and 'n', only splitting into separate branches for the final 'd' and 't'. This shared prefix design makes tries highly memory-efficient when storing datasets with overlapping strings.
+End-of-Word Flags: Because a word like "do" is a complete word but also a prefix for "door," nodes carry a boolean flag (e.g., is_end = True) to signal that the path traced from the root to that specific node forms a valid, complete entry in the dataset.
+
+Performance and Common Applications
+The primary advantage of a trie is search speed. Finding, inserting, or deleting a string of length $m$ takes $O(m)$ time. The time it takes to find a word depends only on the length of the word itself, completely independent of how many millions of other words are stored in the tree.Because of this rapid lookup capability, tries are foundational for:
+Autocomplete and Typeahead: Instantly returning all valid branches that extend from a user's typed prefix.
+NLP and Tokenization: Powering fast dictionary lookups and subword matching algorithms in text processing pipelines.
+Spell Checking: Traversing the tree to validate if a word exists, or backtracking to suggest the nearest valid path.
+IP Routing: Performing longest-prefix matching to determine where to send network packets.
