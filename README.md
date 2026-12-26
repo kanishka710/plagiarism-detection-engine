@@ -34,7 +34,7 @@ uv run python run_integrity_check.py --input_dir ./sample_submissions --output_d
 ### 4. Run on any folder of your own files
 
 ```bash
-uv run python run_integrity_check.py --input_dir ./my_submissions --output_dir ./my_reports
+uv run python run_integrity_check.py --input_dir [INPUT DIR] --output_dir [OUTPUT DIR]
 ```
 
 To force fully offline execution after models are cached:
