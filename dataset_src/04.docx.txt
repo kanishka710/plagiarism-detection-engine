@@ -1,0 +1,11 @@
+#PROMPT
+
+Submitted Proposal: Coastal Fulfillment Restructuring Memo. This memo summarizes our operational recommendations for Harborline's urban grocery division after reviewing route logs, labor rosters, and store backroom layouts during the latest fiscal quarter. Our main goal is restoring positive fulfillment contribution quickly without disrupting core walk-in retail sales.
+
+Across the twelve coastal zones, average van fill rates fell to forty-one percent during mid-afternoon runs because dispatchers prioritized promised arrival times over route consolidation. Drivers spent nearly thirty-four percent of paid shift hours idling in bridge bottlenecks and waiting at curb zones outside apartment complexes with restricted loading bays. Fuel surcharge variance compounded the issue whenever urgent repeat trips covered identical residential blocks twice in the same afternoon.
+
+Before authorizing hardware expenditure on locker kiosks or micro-depots, finance should validate neighborhood parking restrictions and renegotiate afternoon dock access with major property managers. Clear pickup signage and driver staging guidelines reduce friction immediately at minimal capital expense.
+
+#TABLE By contrast, clustering online orders into three synchronized dispatch waves per day paired with neighborhood pickup lockers raises mean vehicle utilization from forty-one percent to seventy-four percent within six months. Afternoon pickup incentives—specifically waiving the standard packing fee for customers collecting between five and seven in the evening—shift nearly twenty-eight percent of single-bag orders away from expensive residential drops. Automated crate labels reduce staging mispicks, cutting costly re-delivery dispatches almost in half during pilot trials at four inland stores.
+
+To sustain execution momentum, regional operations directors should hold bi-weekly retrospectives comparing forecasted order density against realized van fill across every district. Store managers who hit target wave completion metrics should share staging templates with lagging branches so process improvements compound organically across the entire metropolitan footprint.

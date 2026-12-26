@@ -1,0 +1,7 @@
+Supplier Dual-Sourcing Under Semiconductor Volatility
+
+Electronics assemblers historically consolidated component contracts with single tier-one vendors to capture maximum volume rebates and simplify engineering qualification. That single-source playbook broke down once wafer fabrication lead times stretched beyond thirty weeks and spot-market premiums wiped out two years of negotiated unit savings. Manufacturing leaders now evaluate sourcing structures on risk-adjusted contribution margin rather than invoice unit price alone.
+
+Effective dual-sourcing rarely splits volume evenly down the middle. A common allocation assigns seventy percent of baseline demand to a primary vendor and thirty percent to a qualified secondary supplier, preserving active tooling, regular quality audits, and contractual surge rights at both facilities. Even if the secondary contract carries a four to seven percent price premium, it prevents catastrophic assembly-line stoppages when geopolitical disruptions or extreme weather idle a primary plant.
+
+Engineering teams accelerate resilience by standardizing footprints and pin-compatible component families early during prototype reviews. Eliminating bespoke proprietary parts shrinks requalification cycles from nine months to six weeks, giving procurement genuine bargaining leverage during annual price resets.

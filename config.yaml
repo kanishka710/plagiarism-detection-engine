@@ -1,0 +1,10 @@
+seed: 42
+embedding: {model: sentence-transformers/all-MiniLM-L6-v2, batch_size: 64}   # model: hashing -> offline test embedder
+segmentation: {window_sentences: 3, chunk_tokens: 220, chunk_overlap: 30}
+asr: {model: base.en, compute_type: int8, no_speech_threshold: 0.6, logprob_threshold: -1.0, silence_rms: 0.001, cache_dir: .cache/asr}
+matching: {top_k: 10, recall: 0.70, tau_sentence: 0.80, tau_window: 0.80, tau_floor: 0.65, exact_containment: 0.8, near_containment: 0.3, min_sentence_words: 8}
+templates: {min_docs: 4, min_doc_fraction: 0.2, shingle_words: 6, shingle_share: 0.8, position_fraction: 0.3}
+# ai_label_index: run scripts/download_models.py and check id2label before trusting it. model: none -> heuristic only
+ai: {model: Oxidane/tmr-ai-text-detector, ai_label_index: 1, min_words: 80, low_confidence_words: 150}
+risk: {high_pct: 40, medium_pct: 15, high_exact_words: 50, medium_exact_words: 25, ai_medium: 70}
+limits: {min_eligible_words: 15}

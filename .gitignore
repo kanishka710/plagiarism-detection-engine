@@ -1,1 +1,7 @@
-/plans
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+reports/
+
+docs/

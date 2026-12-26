@@ -1,0 +1,7 @@
+Preventive Maintenance Scheduling in Wind Turbine Fleets
+
+Onshore and offshore wind operators lose substantial annual generation revenue when unscheduled gearbox or blade-bearing failures coincide with peak seasonal wind speeds. Traditional calendar-based servicing dispatches technicians at fixed six-month intervals regardless of actual mechanical load, causing unnecessary crane rentals for healthy turbines while missing accelerating fatigue inside heavily buffeted edge units.
+
+Condition-based maintenance combines nacelle vibration sensors, oil-particulate counters, and SCADA temperature anomalies to forecast component degradation weeks before catastrophic seizure. Operations centers can bundle upcoming interventions into single weather-window dispatches, lowering vessel charter expenses and reducing technician overtime. Across multi-gigawatt portfolios, moving from reactive repairs to rolling ninety-day predictive scheduling increases fleet availability while extending major component overhaul horizons.
+
+Implementation discipline remains decisive: noisy sensor pipelines that emit frequent false alarms quickly erode field-crew trust. Engineering teams should calibrate alert thresholds jointly with site mechanics and log confirmed defect feedback after every climb so anomaly models sharpen steadily over successive seasons.

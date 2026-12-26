@@ -1,0 +1,158 @@
+{
+  "files": [
+    {
+      "file": "01.pdf",
+      "role": "original",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": true
+    },
+    {
+      "file": "02.pdf",
+      "role": "original",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": true
+    },
+    {
+      "file": "03.pdf",
+      "role": "hard_negative",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": true
+    },
+    {
+      "file": "04.docx",
+      "role": "exact_copy",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": true
+    },
+    {
+      "file": "05.docx",
+      "role": "original",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": true
+    },
+    {
+      "file": "06.docx",
+      "role": "paraphrase",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": true
+    },
+    {
+      "file": "07.pdf",
+      "role": "external",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": false
+    },
+    {
+      "file": "08.docx",
+      "role": "ai_generated",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": false
+    },
+    {
+      "file": "09.pdf",
+      "role": "formal_human_placeholder",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": true,
+      "pending_human_replacement": true,
+      "note": "AI-written stand-in for Phase 0; replace with genuine human-written text before Phase 3/5 evaluation."
+    },
+    {
+      "file": "10.docx",
+      "role": "partial_copy",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "has_shared_prompt": false
+    },
+    {
+      "file": "11.mp4",
+      "role": "cross_modal",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "tts_standin": true,
+      "tts_engine": "windows_sapi",
+      "pending_human_replacement": true,
+      "note": "TTS stand-in reading paragraph 4 of 02.pdf; replace with human voice recording before final submission."
+    },
+    {
+      "file": "12.mp4",
+      "role": "original",
+      "authorship": "ai",
+      "expected_status": "OK",
+      "tts_standin": true,
+      "tts_engine": "windows_sapi",
+      "pending_human_replacement": true,
+      "note": "Fast TTS stand-in (rate=2) with light pink noise; replace with human voice recording before final submission."
+    },
+    {
+      "file": "13.mp4",
+      "role": "silent",
+      "authorship": "none",
+      "expected_status": "INSUFFICIENT_CONTENT"
+    },
+    {
+      "file": "14.pdf",
+      "role": "empty",
+      "authorship": "none",
+      "expected_status": "UNREADABLE"
+    }
+  ],
+  "pairs": [
+    {
+      "a": "01.pdf",
+      "b": "04.docx",
+      "type": "exact",
+      "planted_text": [
+        "Across the twelve coastal zones, average van fill rates fell to forty-one percent during mid-afternoon runs because dispatchers prioritized promised arrival times over route consolidation. Drivers spent nearly thirty-four percent of paid shift hours idling in bridge bottlenecks and waiting at curb zones outside apartment complexes with restricted loading bays. Fuel surcharge variance compounded the issue whenever urgent repeat trips covered identical residential blocks twice in the same afternoon.",
+        "By contrast, clustering online orders into three synchronized dispatch waves per day paired with neighborhood pickup lockers raises mean vehicle utilization from forty-one percent to seventy-four percent within six months. Afternoon pickup incentives—specifically waiving the standard packing fee for customers collecting between five and seven in the evening—shift nearly twenty-eight percent of single-bag orders away from expensive residential drops. Automated crate labels reduce staging mispicks, cutting costly re-delivery dispatches almost in half during pilot trials at four inland stores."
+      ]
+    },
+    {
+      "a": "05.docx",
+      "b": "06.docx",
+      "type": "paraphrase",
+      "planted_text": [
+        "Sunridge Manufacturing runs four mid-sized injection-molding plants in arid southwestern counties where industrial electricity tariffs impose steep afternoon demand charges between four and eight in the evening.",
+        "Pure rooftop solar alone delivers meaningful midday kilowatt-hour savings, yet generation drops rapidly after five in the afternoon precisely when plastic presses continue operating through second-shift transitions.",
+        "Two financing paths were compared: outright balance-sheet purchase versus a fifteen-year energy-as-a-service lease with a specialized infrastructure developer.",
+        "Rather than retrofitting every site simultaneously, Sunridge should deploy batteries first at the two highest-tariff facilities operating continuous three-shift molding schedules.",
+        "Months one through six prioritize interval-meter audits, structural roof engineering, and utility interconnection applications—typically the longest critical-path bottleneck in southwestern service territories.",
+        "Months seven through twelve cover mechanical installation, inverter commissioning, and shadow-mode dispatch testing across one full shoulder season before relying on automated peak curtailment during peak summer months."
+      ]
+    },
+    {
+      "a": "02.pdf",
+      "b": "10.docx",
+      "type": "partial",
+      "planted_text": [
+        "Technologist overtime surged across seven suburban branches after centralized call centers began booking MRI and CT slots strictly on caller preference without respecting machine changeover intervals. Morning blocks consistently ran forty minutes behind schedule whenever complex contrast studies stacked consecutively, forcing evening catch-up shifts at premium wage multipliers. Meanwhile, late-afternoon slots frequently sat idle because referring physicians lacked real-time visibility into same-week cancellations across neighboring clinics."
+      ]
+    },
+    {
+      "a": "02.pdf",
+      "b": "11.mp4",
+      "type": "cross_modal",
+      "planted_text": [
+        "Standardizing machine templates internally while shifting prior-authorization verification seventy-two hours ahead of arrival eliminates nearly sixty percent of avoidable same-day cancellations. Embedding payer-rule checklists directly inside the referral intake portal prevents incomplete documentation from reaching the scanning bay, lowering rework claims dramatically. Pilot testing across three busy centers raised scanner utilization by fourteen percentage points and trimmed paid technologist overtime by nearly one-third inside two quarters."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "file": "07.pdf",
+      "reference": "ref_03.txt",
+      "planted_text": [
+        "When fare multipliers climb steeply during shoulder periods, price-sensitive riders migrate back to private cars or intercity buses rather than shifting their departure times by two hours. Over repeated billing cycles, erratic ticket prices undermine the predictability that drives monthly pass adoption and corporate travel contracts. Public transit authorities therefore often achieve healthier revenue stability by capping dynamic surcharges at a transparent ceiling while pairing moderate peak pricing with guaranteed off-peak bundle discounts.",
+        "Empirical fare audits across European and East Asian commuter lines also reveal that simplified three-band tariff structures outperform continuous real-time repricing on customer satisfaction metrics. Travelers tolerate predictable peak, standard, and saver bands because they can plan household budgets around clear departure windows without checking fluctuating apps before every commute."
+      ]
+    }
+  ]
+}

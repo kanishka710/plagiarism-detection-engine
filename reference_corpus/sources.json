@@ -1,0 +1,62 @@
+{
+  "ref_01.txt": {
+    "title": "Cold-Chain Logistics in Emerging Grocery Markets",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_02.txt": {
+    "title": "Subscription Retention in Consumer Hardware Ecosystems",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_03.txt": {
+    "title": "Dynamic Pricing Trade-offs for Regional Rail Operators",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_04.txt": {
+    "title": "Supplier Dual-Sourcing Under Semiconductor Volatility",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_05.txt": {
+    "title": "Micro-Fulfillment Centers in Dense Urban Retail",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_06.txt": {
+    "title": "Circular Packaging Economics in Personal Care Brands",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_07.txt": {
+    "title": "Credit Underwriting Using Alternative Utility Payments",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_08.txt": {
+    "title": "Battery-Swap Infrastructure for Commercial Two-Wheelers",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_09.txt": {
+    "title": "Preventive Maintenance Scheduling in Wind Turbine Fleets",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  },
+  "ref_10.txt": {
+    "title": "Hospital Outpatient Scheduling and No-Show Mitigation",
+    "url": "",
+    "license": "synthetic-cc0",
+    "synthetic": true
+  }
+}

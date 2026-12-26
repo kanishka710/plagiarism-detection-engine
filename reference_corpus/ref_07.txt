@@ -1,0 +1,7 @@
+Credit Underwriting Using Alternative Utility Payments
+
+Retail lenders serving first-time borrowers frequently struggle with thin traditional credit bureau files, resulting in unnecessarily high rejection rates for otherwise disciplined households. Alternative underwriting frameworks incorporate recurring utility payments, mobile phone top-ups, and verified rental ledgers to evaluate repayment consistency over trailing twelve-month windows.
+
+Statistical validation confirms that timely electricity and telecom settlements correlate strongly with installment-loan performance, especially among salaried gig workers and micro-merchants. Crucially, model governance teams must audit proxy variables carefully to prevent demographic bias or geographic redlining from entering automated scoring trees. Regulators increasingly require explainable reason codes detailing the exact behavioral factors supporting any adverse credit decision.
+
+Deployment also hinges on explicit borrower consent and frictionless data ingestion. When applicants can authorize digital biller verification in under ninety seconds inside a mobile onboarding flow, completion rates improve sharply and lenders capture richer cash-flow signals without demanding physical paper bank statements.
